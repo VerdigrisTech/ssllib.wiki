@@ -1,2 +1,1 @@
-{{PAGENAME}}
-Return to [[Home]]
+{{#ifeq: {{PAGENAME}} | Home | Return to [[Home]]}}
