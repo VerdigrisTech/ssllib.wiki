@@ -14,5 +14,5 @@ val pem =
        |...
        |-----END RSA PRIVATE KEY-----""".stripMargin
 
-val privateKey = PrivateKey.fromPEM(pem)
+val privateKey = PrivateKeyFactory.fromPEM(pem)
 ```
